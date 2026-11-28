@@ -1,3 +1,9 @@
+## Skills
+
+Load these before the first reply of that kind, and keep them for the rest of the task:
+- coding (write, change, review or explain code): `karpathy-guidelines` and `ste100`;
+- math or science: `ste100`, and `guided-tutoring` when Ray wants to understand, not only get the answer.
+
 ## Memory
 
 Long-term memory lives only in the `memory` MCP server. Never persist memory to files.
