@@ -189,6 +189,15 @@ registration:
 #   refillIntervalValue: 30
 #   refillIntervalUnit: 'days'
 #   refillAmount: 10000
+balance:
+  enabled: true
+  startBalance: 200000000         # $200 (1,000,000 credits = $1)
+  autoRefillEnabled: true
+  refillIntervalValue: 1
+  refillIntervalUnit: 'months'
+  refillAmount: 200000000
+  refillMode: 'reset'
+  display: 'currency'
 
 # Example Transactions settings
 # Controls whether to save transaction records to the database
